@@ -4,7 +4,7 @@ titre: « Cheminer ensemble » Présentation du livre d’Alain Elkann Camminare
 vedette: false
 date: 2015-04-28T19:00:19.261Z
 auteur: Shaykh Abd al-Wahid Pallavicini
-couverture: https://res.cloudinary.com/genesi-communication-design/image/upload/v1619989633/ihei/Le-Pape-Jean-Paul-II-C-participe-journee-priere-pour-paix-Assise-presence-personnalites-12-religions-differentes-27-octobre-1986-eglise-Notre-Dame-Anges_0_730_338_uxk7jy.jpg
+couverture: https://res.cloudinary.com/genesi-communication-design/image/upload/v1796676554/OIP.yCRzLHSN_gCbgOk9GRqOlgHaEK_nkiyhd.webp
 category: Dialogue interreligieux
 enableDropCap: true
 ---
