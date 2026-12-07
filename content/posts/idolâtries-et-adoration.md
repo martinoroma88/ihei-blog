@@ -87,7 +87,7 @@ et encore, une invitation à l’abandon&nbsp;:
 
 > Qu’il suffise à ta peine, dans les épreuves que tu endures, de savoir qu’Il est, Lui le Très-Haut, Celui qui t’éprouve. Celui dont les décrets s’accomplissent en toi est aussi Celui qui a coutume de choisir ce qu’il y a de mieux pour toi.
 
-Le cas de la pratique de la pleine conscience est particulièrement révélateur. Issue des pratiques bouddhistes, elle a été progressivement extirpée de son cadre doctrinal et rituel pour devenir une technique de gestion du stress, prescrite par des médecins, enseignée dans les entreprises, et désormais intégrée dans des applications mobiles. Ce faisant, elle n’est plus qu’un outil au service de la productivité du moi —&nbsp;le paradoxe étant qu’une pratique originellement destinée à dissoudre l’illusion du moi est devenue un moyen de le renforcer et de le rendre plus performant.
+Le cas de la pratique de la pleine conscience est particulièrement révélateur. Issue des pratiques bouddhistes, elle a été progressivement extirpée de son cadre doctrinal et rituel pour devenir une technique de gestion du stress, prescrite par des médecins, enseignée dans les entreprises, et désormais intégrée dans des applications mobiles. Ce faisant, elle n’est plus qu’un outil au service de la productivité du moi. Le paradoxe étant qu’une pratique originellement destinée à dissoudre l’illusion du moi est devenue un moyen de le renforcer et de le rendre plus performant.
 
 ### Le *dhikr* comme présence à Dieu
 
