@@ -91,7 +91,7 @@ Le cas de la pratique de la pleine conscience est particulièrement révélateur
 
 ### Le *dhikr* comme présence à Dieu
 
-On pourrait objecter que certaines formes de *dhikr* islamique produisent des effets similaires de calme et de recentrage. C’est vrai. Mais la différence est radicale. Le *dhikr* —&nbsp;littéralement le «&nbsp;souvenir&nbsp;», le «&nbsp;rappel&nbsp;»&nbsp;— n’est pas une technique de présence à soi, mais une présence à Dieu. Son mouvement est inverse à celui du bien-être psychologique&nbsp;: là où ce dernier recueille le moi sur lui-même pour l’apaiser, le *dhikr* l’ouvre et le dessaisit. Ce n’est pas le pratiquant qui produit un état —&nbsp;c’est Dieu qui Se rappelle à celui qui Le rappelle, selon la parole coranique&nbsp;:
+On pourrait objecter que certaines formes de *dhikr* islamique produisent des effets similaires de calme et de recentrage. C’est vrai. Mais la différence est radicale. Le *dhikr*, littéralement le «&nbsp;souvenir&nbsp;», le «&nbsp;rappel&nbsp;», n’est pas une technique de présence à soi, mais une présence à Dieu. Son mouvement est inverse à celui du bien-être psychologique&nbsp;: là où ce dernier recueille le moi sur lui-même pour l’apaiser, le *dhikr* l’ouvre et le dessaisit. Ce n’est pas le pratiquant qui produit un état, c’est Dieu qui Se rappelle à celui qui Le rappelle, selon la parole coranique&nbsp;:
 
 > Souvenez-vous de Moi, Je Me souviendrai de vous.[^14]
 
