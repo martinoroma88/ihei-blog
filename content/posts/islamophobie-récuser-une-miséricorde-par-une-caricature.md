@@ -1,0 +1,50 @@
+---
+titre: "Islamophobie : récuser une miséricorde par une caricature"
+vedette: false
+date: 2026-11-30T21:24:01.011Z
+auteur: Imam Yahya Pallavicini
+category: Islam et République
+enableDropCap: false
+---
+## Fausses peurs ou crainte de la Vérité
+
+Ceux qui ont oublié Dieu ont peur du bien de ceux qui continuent à cultiver le saint souvenir de Dieu. Pourquoi&nbsp;? Parce que l’observance d’une religion façonne la vie et la personne à l’image de l’Identité de Dieu ou, comme le dit le Saint Coran, du Miséricordieux.
+
+Le musulman vit en s’efforçant de mettre en pratique et de découvrir la science sacrée de la Miséricorde d’Allah. Il croit, comme beaucoup de croyants d’autres communautés de foi, que c’est cette sainte Miséricorde qui a créé le monde et l’humanité, ainsi que les signes, les symboles, les significations et les mystères de la vie et de chaque personne, de son esprit, de son âme, de son cœur. La vie du musulman est un effort constant d’adoration et de recherche&nbsp;: trouver la clé de lecture et d’interprétation de la Révélation du Miséricordieux, qui façonne toute forme et renouvelle, à chaque instant, la communication et le goût du souffle spirituel.
+
+
+Toute chose et toute occasion nous ouvrent à la reconnaissance du miracle de l’art du Miséricordieux et nous permettent de nous souvenir de Dieu, en nous et au-delà de nous, aux côtés de nos compagnons et de notre famille, dans la dynamique de nos responsabilités d’étude et de travail, de prière et d’approfondissement intellectuel. Le croyant découvre sa relation saine à l’ontologie humaine, à Sa Nature et à Sa Propriété, et découvre un sens de la vie et du monde, qui doivent être administrés selon une perspective universelle&nbsp;: la vie et le monde comme reconnexion et comme retour à l’Un, à l’Unité dans le Principe, à l’Origine et à l’Essence de la Réalité.
+
+
+Et pourquoi tout cela devrait-il provoquer de la peur, une phobie&nbsp;?
+
+
+Cette tension universelle met mal à l’aise les penchants négatifs et passionnels de l’âme, de l’esprit et des comportements des individus qui ont oublié Dieu et veulent, au contraire, limiter la vie et la gestion de la terre en coupant l’existence et le monde de l’univers, en dissociant les choses de la Réalité métaphysique, de la Seigneurie du Miséricordieux. Pour réaliser cette séparation, ils affichent la rébellion et l’arrogance, corrompent les peuples et la terre, et tentent d’obscurcir la lumière des cieux et de la vraie foi, ou de la foi en la Vérité. Leur séduction consiste à absolutiser ce qui est relatif et à rabaisser ce qui est Absolu, au mépris de la règle des priorités et des proportions.
+
+
+Mais de quoi ont peur les puissants de la terre et les faux maîtres de l’individualisme&nbsp;?
+Ils ont peur de devoir admettre l’échec de leur grande illusion, celle d’un pouvoir alternatif et indépendant, le pouvoir d’une volonté d’être et d’avoir tout ce que l’ego désire, un culte qui consiste à s’adorer soi-même et à imposer une logique de suprématie, un empire de tyrannie. Pour ne pas avoir peur, ils doivent susciter une psychose collective chez les peuples ou, pire encore, manipuler les fausses peurs entre les peuples, en fabriquant l’artifice d’un affrontement entre frères et sœurs, entre croyants, entre créatures, entre citoyens, entre hommes et femmes, entre adultes et jeunes.
+
+
+L’artifice de la polarisation consiste à exacerber la caricature du bien et du mal et à l’associer à une mentalité, à une forme, à un détail, contre un autre détail, contre une autre forme, souvent au sein de la même mentalité. Celui qui a peur ne peut pas se permettre une pause de méditation et de vérification, une pause de changement et de soin, une pause de dialogue et de concertation. Cela laisserait en effet place à l’humilité et à la dignité de la nature humaine, qui sont précisément le remède aux maladies de l’orgueil et de l’ignorance. La religion a cette fonction de conversion et d’orientation, de clarification et d’approfondissement, de concentration, de renouvellement et d’illumination. La religion est adoration et contemplation de Dieu, le Dieu Unique de toutes les créatures et de tous les croyants, l’Unique qui nous unit dans le respect des diverses articulations de la science sacrée entre les mondes.
+
+
+L’Islam rappelle ce cadre traditionnel que d’autres doctrines et d’autres envoyés de Dieu avaient déjà présenté avant lui, par disposition providentielle. Le monothéisme abrahamique, le judaïsme, le christianisme, mais aussi l’hindouisme, le bouddhisme et le taoïsme répondent à cet appel des traditions spirituelles qui, avec des langages et des grammaires, des doctrines et des disciplines, des symboles et des rites différents, guident et accompagnent leurs communautés respectives afin qu’elles honorent et aiment le service au cours de la vie sur terre.
+
+
+Créer une rivalité, une compétition ou un conflit entre les peuples de croyants est une vulgaire manœuvre de pouvoir, qui cherche à instiller la fausse idée d’une supériorité ou d’une infériorité, d’une suprématie ou d’une oppression, d’une conquête ou d’une inquisition, d’un héros ou d’une victime. Cette corruption du pouvoir s’est aussi infiltrée dans la mentalité et dans l’âme de certains religieux, qui ont trahi leur obéissance spirituelle et leur communauté par faiblesse de foi ou par calcul, pour assurer leur propre existence.
+Cette crise a produit une société moderne qui dépend de la politique profane, et non plus de l’intelligence des sages et de la civilité entre croyants&nbsp;; bien plus, la religion y est instrumentalisée, pour ou contre un parti ou une idéologie du moment. À la décadence des empires ou des califats succède l’arrogance des dictateurs du nationalisme, du commerce avide, de la communication artificielle.
+
+
+Mais les religions ne sont ni l’alternative ni la solution à ces régimes totalitaires&nbsp;: elles sont un guide et un accompagnement pour une foi, pour une intelligence du cœur du croyant qui s’ouvre à la supériorité de l’Esprit. C’est cette grâce pacifiante qui inspire clarté et ordre entre l’esprit et les responsabilités, dans tous les domaines de la vie. Et pourtant, nous assistons également, depuis le siècle dernier, à la décadence de l’intellectualité islamique, agressée par le puritanisme exclusif, le formalisme bigot, le fondamentalisme politique, la guérilla armée, la haine et le ressentiment justiciers, la dissidence et la violence, la barbarie machiste et la bestialité fratricide. Tout cela doit susciter chez les peuples et chez les croyants horreur et condamnation, mais ne saurait être manipulé au détriment de l’authenticité de la foi des croyants et des citoyens juifs, chrétiens et musulmans, en Orient comme en Occident.
+
+
+Dénoncer la criminalité du terrorisme et la fausseté de la propagande de haine, plutôt que nier la miséricorde divine présente dans les religions, est un devoir éducatif et cognitif entre les peuples. Autrement, on risque d’adopter le lieu commun banal selon lequel les religions seraient la cause des conflits, ou le préjugé selon lequel certains croyants seraient pires que d’autres, voire indignes de survivre et de bénéficier de la citoyenneté. La vie est sacrée pour chaque personne, et la dignité du croyant et du citoyen ne doit jamais être confondue avec les jeux de pouvoir ni négociée avec eux, et encore moins avec la criminalité organisée.
+Enfin, permettez-moi de résumer ce que la doctrine des maîtres musulmans expose et distingue entre la peur de l’homme et la crainte du croyant. Khawf est le terme qui se prête le mieux à être traduit par «&nbsp;peur&nbsp;»&nbsp;: c’est le sentiment de peur face à l’inconnu qui nous attend&nbsp;; l’homme a un instinct de conservation qui le pousse à avoir peur des conséquences de ses actes hasardeux, il a peur des châtiments qui pourraient être prononcés le jour du jugement. Il s’agit de la peur du mal comme destin. Un autre terme est ahl al-khashiyah, «&nbsp;les gens de la crainte&nbsp;». Dans ce cas, la crainte révérencielle des vertueux qui craignent Dieu se rapporte au bien de Dieu&nbsp;: on craint Dieu en ayant l’intuition et la conscience de Sa Grandeur et de Sa Toute-Puissance. Un dernier terme, synonyme de peur, est al-tawqâ. Al-muttaqûn&nbsp;: ce sont ceux qui suivent cette voie et témoignent de leur profond respect envers la supériorité divine dont tout dépend.
+
+
+Comme vous le voyez, ces termes de la Révélation islamique nous introduisent à différentes formes et à différents niveaux de la piété spirituelle, qui décline la crainte de Dieu. Aucun de ces termes ne prend jamais la forme de la peur psychique ou de la terreur psychologique&nbsp;: tous expriment des degrés de saine crainte dans la recherche et le dévoilement de Dieu.
+
+
+La phobie de l’Islam ou des musulmans, en revanche, est une grossière généralisation fondée sur un ennemi idéal et irréel, qui sert à exclure un frère et une sœur, un croyant et un citoyen, à ignorer et à ne pas respecter leurs spécificités spirituelles et culturelles, à diaboliser leur foi et à récuser les racines doctrinales de leur religion. On a fabriqué une caricature exotique de bandits sarrasins ou de sauvages migrants, tout cela pour s’obstiner à ne pas rencontrer ni connaître d’autres témoins et d’autres interprètes d’une civilisation de la miséricorde divine, et pour revendiquer, à la place, une guerre tribale de destruction.
+Destruction globale ou civilisation de la miséricorde divine&nbsp;? Il n’y a ni temps à perdre ni autre choix&nbsp;: il faut que les héritiers des prophètes et les peuples, avec les gens de la piété spirituelle, sachent garder et transmettre les semences de connaissance à une nouvelle génération de personnes qui cesse de se faire du mal et sache vivre, pour toujours, dans la grâce de Dieu et dans une paix «&nbsp;non pas comme le monde la donne&nbsp;».
