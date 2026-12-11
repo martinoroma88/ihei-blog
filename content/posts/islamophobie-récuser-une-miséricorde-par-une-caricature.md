@@ -2,7 +2,7 @@
 titre: "Islamophobie : récuser une miséricorde par une caricature"
 vedette: false
 date: 2026-11-30T21:24:01.011Z
-auteur: Imam Yahya Pallavicini
+auteur: Yahya Pallavicini
 category: Islam et République
 enableDropCap: false
 ---
